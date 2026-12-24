@@ -1,0 +1,5 @@
+print("My name is Suhani")
+print("I am a second year engineering student")
+print("My college is MITS Gwalior")
+print("My branch is Computer Science and Design")
+print("I am learning python and DSA")
